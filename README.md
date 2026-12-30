@@ -92,6 +92,8 @@ Las diferencias se editan en `tools/data/differences.json`, nunca en `site/difer
 
 Después de un despliegue con páginas nuevas, `cd tools && pnpm run indexnow` avisa a Bing y a otros buscadores con las URLs de `site/sitemap.xml`.
 
+Las visitas se cuentan con Cloudflare Web Analytics, sin cookies y con datos agregados: `site/js/visit-counter.js` solo se prende en el dominio publicado, así que una copia o un fork no manda nada.
+
 Las páginas de `site/en/` no se editan a mano: salen de las páginas en español y del diccionario `tools/i18n/en.json`. Si cambias un texto en español, agrega su traducción al diccionario; `localize.ts` avisa qué falta.
 
 ## Contribuir
